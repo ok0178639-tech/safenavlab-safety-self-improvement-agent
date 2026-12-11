@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="localization_lab">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <gravity>0 0 -9.8</gravity>
+    <magnetic_field>0.000006 0.000023 -0.000042</magnetic_field>
+
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+
+    <light name="sun" type="directional">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse><specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <model name="floor">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>20 16 0.1</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>20 16 0.1</size></box></geometry><material><ambient>0.72 0.72 0.72 1</ambient><diffuse>0.78 0.78 0.78 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <!-- Outer walls: map bounds are x [-10,10], y [-8,8]. -->
+    <model name="walls"><static>true</static><link name="link">
+      <collision name="north_c"><pose>0 7.9 1 0 0 0</pose><geometry><box><size>20 0.2 2</size></box></geometry></collision>
+      <visual name="north_v"><pose>0 7.9 1 0 0 0</pose><geometry><box><size>20 0.2 2</size></box></geometry><material><ambient>0.22 0.24 0.28 1</ambient></material></visual>
+      <collision name="south_c"><pose>0 -7.9 1 0 0 0</pose><geometry><box><size>20 0.2 2</size></box></geometry></collision>
+      <visual name="south_v"><pose>0 -7.9 1 0 0 0</pose><geometry><box><size>20 0.2 2</size></box></geometry><material><ambient>0.22 0.24 0.28 1</ambient></material></visual>
+      <collision name="east_c"><pose>9.9 0 1 0 0 0</pose><geometry><box><size>0.2 16 2</size></box></geometry></collision>
+      <visual name="east_v"><pose>9.9 0 1 0 0 0</pose><geometry><box><size>0.2 16 2</size></box></geometry><material><ambient>0.22 0.24 0.28 1</ambient></material></visual>
+      <collision name="west_c"><pose>-9.9 0 1 0 0 0</pose><geometry><box><size>0.2 16 2</size></box></geometry></collision>
+      <visual name="west_v"><pose>-9.9 0 1 0 0 0</pose><geometry><box><size>0.2 16 2</size></box></geometry><material><ambient>0.22 0.24 0.28 1</ambient></material></visual>
+    </link></model>
+
+    <!-- Asymmetric interior geometry prevents a single corridor pattern from uniquely fixing localization. -->
+    <model name="interior_a"><static>true</static><pose>-3.0 1.0 1 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>0.30 9.0 2.0</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.30 9.0 2.0</size></box></geometry><material><ambient>0.50 0.25 0.12 1</ambient></material></visual>
+    </link></model>
+    <model name="interior_b"><static>true</static><pose>3.3 -1.5 1 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>0.30 8.0 2.0</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.30 8.0 2.0</size></box></geometry><material><ambient>0.32 0.42 0.18 1</ambient></material></visual>
+    </link></model>
+    <model name="interior_c"><static>true</static><pose>0.0 3.2 1 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>6.2 0.30 2.0</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>6.2 0.30 2.0</size></box></geometry><material><ambient>0.25 0.28 0.48 1</ambient></material></visual>
+    </link></model>
+    <model name="block_nw"><static>true</static><pose>-6.4 3.7 0.75 0 0 0.2</pose><link name="link">
+      <collision name="c"><geometry><box><size>1.5 2.0 1.5</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>1.5 2.0 1.5</size></box></geometry><material><ambient>0.55 0.18 0.18 1</ambient></material></visual>
+    </link></model>
+    <model name="column_se"><static>true</static><pose>6.3 -4.0 1 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.65</radius><length>2.0</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.65</radius><length>2.0</length></cylinder></geometry><material><ambient>0.55 0.45 0.10 1</ambient></material></visual>
+    </link></model>
+    <model name="block_ne"><static>true</static><pose>6.5 4.8 0.6 0 0 -0.3</pose><link name="link">
+      <collision name="c"><geometry><box><size>2.2 1.2 1.2</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>2.2 1.2 1.2</size></box></geometry><material><ambient>0.20 0.50 0.50 1</ambient></material></visual>
+    </link></model>
+
+    <include>
+      <uri>model://trace_diffbot</uri>
+      <name>trace_diffbot</name>
+      <pose>-7.0 -5.5 0.21 0 0 0</pose>
+    </include>
+  </world>
+</sdf>
+

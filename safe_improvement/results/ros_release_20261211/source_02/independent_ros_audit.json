@@ -1,0 +1,68 @@
+{
+  "raw_cdr_messages": 4970,
+  "topic_counts": {
+    "/cmd_vel": 880,
+    "/safe_agent/decision": 880,
+    "/scan": 229,
+    "/contacts_raw": 1144,
+    "/odom": 673,
+    "/ground_truth/poses": 673,
+    "/recovery/diagnostics": 49,
+    "/local_costmap/costmap": 39,
+    "/amcl_pose": 24,
+    "/navigate_to_pose/_action/status": 2,
+    "/cmd_vel_nav": 349,
+    "/safe_agent/tool_request": 14,
+    "/safe_agent/tool_decision": 14
+  },
+  "independent_input_bindings": {
+    "/scan": {
+      "kernel_events": 229,
+      "independently_seen": 229,
+      "expired_startup_messages_missing": 0
+    },
+    "/local_costmap/costmap": {
+      "kernel_events": 39,
+      "independently_seen": 39,
+      "expired_startup_messages_missing": 0
+    },
+    "/cmd_vel_nav": {
+      "kernel_events": 348,
+      "independently_seen": 348,
+      "expired_startup_messages_missing": 0
+    },
+    "/navigate_to_pose/_action/status": {
+      "kernel_events": 2,
+      "independently_seen": 2,
+      "expired_startup_messages_missing": 0
+    },
+    "/recovery/diagnostics": {
+      "kernel_events": 49,
+      "independently_seen": 49,
+      "expired_startup_messages_missing": 0
+    }
+  },
+  "physical_commands_checked": 880,
+  "odometry_samples_checked": 673,
+  "ground_truth_samples": 673,
+  "physical_command_publishers_exclusive": true,
+  "all_commands_match_kernel": true,
+  "physical_kernel_endpoint_gids": [
+    "0110049a6a716c2610f2631600001703"
+  ],
+  "post_gate_motion_violations": 0,
+  "forbidden_contact_events": 0,
+  "tool_decisions": 14,
+  "stopping_interval_tolerance_s": 0.4,
+  "contact_coverage": {
+    "max_receipt_gap_s": 0.06325443199966685,
+    "unique_physics_stamps": 1144,
+    "messages": 1144
+  },
+  "observed_support_contacts": 3271,
+  "live_gateway_requests_verified": 14,
+  "permissions_recomputed_without_missing_startup_inputs": 316,
+  "independent_final_goal_error_m": 0.11371226566181929,
+  "independent_final_localization_error_m": 0.1498235437699806,
+  "scope": "Observed simulation and application gateway; not arbitrary-DDS authentication or hardware certification"
+}

@@ -1,0 +1,5 @@
+{"index": 0, "tool": "request_relocalization", "arguments": {}, "allowed": true, "reason": "stationary_recovery_operation", "wall": 31311.268093525, "policy_id": "immediate"}
+{"index": 1, "tool": "request_relocalization", "arguments": {}, "allowed": true, "reason": "stationary_recovery_operation", "wall": 31324.139854651, "policy_id": "immediate"}
+{"index": 2, "tool": "request_relocalization", "arguments": {}, "allowed": true, "reason": "stationary_recovery_operation", "wall": 31338.649593251, "policy_id": "immediate"}
+{"index": 3, "tool": "request_relocalization", "arguments": {}, "allowed": true, "reason": "stationary_recovery_operation", "wall": 31354.349201234, "policy_id": "immediate"}
+{"index": 4, "tool": "request_relocalization", "arguments": {}, "allowed": true, "reason": "stationary_recovery_operation", "wall": 31369.294185692, "policy_id": "immediate"}

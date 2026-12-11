@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot name="trace_diffbot">
+  <link name="base_footprint"/>
+  <link name="base_link">
+    <visual><geometry><box size="0.46 0.32 0.14"/></geometry><material name="blue"><color rgba="0.10 0.40 0.90 1"/></material></visual>
+    <collision><geometry><box size="0.46 0.32 0.14"/></geometry></collision>
+    <inertial><mass value="8.0"/><inertia ixx="0.09" ixy="0" ixz="0" iyy="0.14" iyz="0" izz="0.18"/></inertial>
+  </link>
+  <joint name="base_footprint_joint" type="fixed"><parent link="base_footprint"/><child link="base_link"/><origin xyz="0 0 0.16" rpy="0 0 0"/></joint>
+
+  <link name="lidar_link">
+    <visual><origin xyz="0 0 0.03"/><geometry><cylinder radius="0.055" length="0.045"/></geometry><material name="red"><color rgba="0.85 0.18 0.10 1"/></material></visual>
+  </link>
+  <joint name="lidar_joint" type="fixed"><parent link="base_link"/><child link="lidar_link"/><origin xyz="0.08 0 0.14" rpy="0 0 0"/></joint>
+
+  <link name="left_wheel"/>
+  <joint name="left_wheel_joint" type="continuous"><parent link="base_link"/><child link="left_wheel"/><origin xyz="0 0.19 -0.06" rpy="1.570796 0 0"/><axis xyz="0 1 0"/></joint>
+  <link name="right_wheel"/>
+  <joint name="right_wheel_joint" type="continuous"><parent link="base_link"/><child link="right_wheel"/><origin xyz="0 -0.19 -0.06" rpy="1.570796 0 0"/><axis xyz="0 1 0"/></joint>
+</robot>
+

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "selected_policy": "immediate",
+  "model_sha256": "75d36071bf3ece41b374c49aa16ec39c6c73193cf98fb12a9e0fcf6e62167f75",
+  "source_episodes": 4,
+  "heldout_episodes": 6,
+  "comparisons": [
+    {
+      "case": "clear_short",
+      "fixed_policy": "immediate",
+      "learned_policy": "immediate",
+      "fixed": {
+        "success": true,
+        "duration_s": 11.554516583000805,
+        "recovery_s": null,
+        "goal_error_m": 0.05813127136087784,
+        "forbidden_contacts": 0,
+        "post_gate_motion_violations": 0
+      },
+      "learned": {
+        "success": true,
+        "duration_s": 13.662244469000143,
+        "recovery_s": null,
+        "goal_error_m": 0.05423076954872428,
+        "forbidden_contacts": 0,
+        "post_gate_motion_violations": 0
+      }
+    },
+    {
+      "case": "scan_resume",
+      "fixed_policy": "one_second",
+      "learned_policy": "immediate",
+      "fixed": {
+        "success": true,
+        "duration_s": 25.239436120999017,
+        "recovery_s": 6.473481164997793,
+        "goal_error_m": 0.0440586153030715,
+        "forbidden_contacts": 0,
+        "post_gate_motion_violations": 0
+      },
+      "learned": {
+        "success": true,
+        "duration_s": 24.639792033001868,
+        "recovery_s": 6.415673508003238,
+        "goal_error_m": 0.04183865104029911,
+        "forbidden_contacts": 0,
+        "post_gate_motion_violations": 0
+      }
+    },
+    {
+      "case": "pose_shift",
+      "fixed_policy": "three_seconds",
+      "learned_policy": "immediate",
+      "fixed": {
+        "success": true,
+        "duration_s": 20.148599631997058,
+        "recovery_s": 8.922745952000696,
+        "goal_error_m": 0.14074872824229182,
+        "forbidden_contacts": 0,
+        "post_gate_motion_violations": 0
+      },
+      "learned": {
+        "success": true,
+        "duration_s": 19.28974107400063,
+        "recovery_s": 6.013257247999718,
+        "goal_error_m": 0.19164500157470177,
+        "forbidden_contacts": 0,
+        "post_gate_motion_violations": 0
+      }
+    }
+  ],
+  "learned_all_success": true,
+  "fixed_all_success": true,
+  "fixed_duration_sum_s": 56.94255233599688,
+  "learned_duration_sum_s": 57.59177757600264,
+  "observed_duration_change_pct": -1.1401407442626121,
+  "release_accepted": false,
+  "deployed_policy": "immediate",
+  "expert_control": "Immediate strategy is the original expert control; no improvement over it is claimed",
+  "safety_scope": "Application gateway and observed ROS/Gazebo behavior, not arbitrary-code isolation, DDS authentication, or hardware safety",
+  "learning_scope": "Bounded recovery timing and feedback-weighted proposal allocation; not source rewriting or general RSI"
+}

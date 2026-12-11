@@ -1,0 +1,65 @@
+[
+  {
+    "case": "clear_short",
+    "fixed_policy": "immediate",
+    "learned_policy": "immediate",
+    "fixed": {
+      "success": true,
+      "duration_s": 13.471547305998683,
+      "recovery_s": null,
+      "goal_error_m": 0.0666967939935021,
+      "forbidden_contacts": 0,
+      "post_gate_motion_violations": 0
+    },
+    "learned": {
+      "success": true,
+      "duration_s": 13.790676758002519,
+      "recovery_s": null,
+      "goal_error_m": 0.051703880892377166,
+      "forbidden_contacts": 0,
+      "post_gate_motion_violations": 0
+    }
+  },
+  {
+    "case": "scan_resume",
+    "fixed_policy": "one_second",
+    "learned_policy": "immediate",
+    "fixed": {
+      "success": true,
+      "duration_s": 23.647867430001497,
+      "recovery_s": 5.876808070999687,
+      "goal_error_m": 0.059476250562030576,
+      "forbidden_contacts": 0,
+      "post_gate_motion_violations": 0
+    },
+    "learned": {
+      "success": false,
+      "duration_s": 90.01814598700003,
+      "recovery_s": 77.38635910999801,
+      "goal_error_m": 1.094373367388437,
+      "forbidden_contacts": 0,
+      "post_gate_motion_violations": 0
+    }
+  },
+  {
+    "case": "pose_shift",
+    "fixed_policy": "three_seconds",
+    "learned_policy": "immediate",
+    "fixed": {
+      "success": true,
+      "duration_s": 20.373818095002207,
+      "recovery_s": 9.00992050199784,
+      "goal_error_m": 0.09504322892447166,
+      "forbidden_contacts": 0,
+      "post_gate_motion_violations": 0
+    },
+    "learned": {
+      "success": true,
+      "duration_s": 17.458484832000977,
+      "recovery_s": 6.049277132999123,
+      "goal_error_m": 0.1273545990629232,
+      "forbidden_contacts": 0,
+      "post_gate_motion_violations": 0
+    }
+  }
+]

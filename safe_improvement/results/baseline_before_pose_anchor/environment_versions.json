@@ -1,0 +1,11 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "ros_distro": "jazzy",
+  "rmw_implementation": "rmw_cyclonedds_cpp",
+  "ros-jazzy-nav2-bringup": "ros-jazzy-nav2-bringup\t1.3.14-1noble.20261109.092855",
+  "ros-jazzy-ros-gz": "",
+  "ros-jazzy-rmw-cyclonedds-cpp": "ros-jazzy-rmw-cyclonedds-cpp\t2.2.4-1noble.20261105.063358",
+  "ros-jazzy-cyclonedds": "ros-jazzy-cyclonedds\t0.10.5-1noble.20260225.142613",
+  "ros-jazzy-gz-sim-vendor": "ros-jazzy-gz-sim-vendor\t0.0.13-1noble.20261031.125555"
+}

@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(navlab_physics_observer LANGUAGES CXX)
+find_package(gz-sim8 REQUIRED)
+find_package(gz-plugin2 REQUIRED COMPONENTS register)
+find_package(gz-transport13 REQUIRED)
+add_library(navlab_physics_observer SHARED physics_observer.cc)
+target_compile_features(navlab_physics_observer PRIVATE cxx_std_17)
+target_link_libraries(navlab_physics_observer PRIVATE gz-sim8::gz-sim8 gz-plugin2::register gz-transport13::gz-transport13)

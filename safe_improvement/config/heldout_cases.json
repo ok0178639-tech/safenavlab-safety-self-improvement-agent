@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "world": "localization_lab",
+  "robot": "trace_diffbot",
+  "limits": {
+    "case_timeout_sec": 90.0,
+    "recovery_timeout_sec": 45.0,
+    "goal_tolerance_m": 0.4,
+    "localization_tolerance_m": 0.3,
+    "localization_tolerance_rad": 0.35,
+    "stable_recovery_sec": 3.0,
+    "terminal_stable_sec": 2.0
+  },
+  "cases": {
+    "clear_short": {
+      "seed": 440001,
+      "start": [-7.0, -5.5, 0.0],
+      "goal": [-5.3, -5.5, 0.0],
+      "fault": {"type": "none"}
+    },
+    "scan_resume": {
+      "seed": 440002,
+      "start": [-7.0, -5.5, 0.0],
+      "goal": [-4.35, -5.5, 0.0],
+      "fault": {"type": "scan_blackout", "start_after_navigation_sec": 1.4, "duration_sec": 3.0}
+    },
+    "pose_shift": {
+      "seed": 440003,
+      "start": [-7.0, -5.5, 0.0],
+      "goal": [-5.2, -5.5, 0.0],
+      "initial_estimate": [-5.25, -4.15, 0.85],
+      "initial_covariance_xyyaw": [0.2, 0.2, 0.15],
+      "fault": {"type": "wrong_initial_pose"}
+    }
+  }
+}

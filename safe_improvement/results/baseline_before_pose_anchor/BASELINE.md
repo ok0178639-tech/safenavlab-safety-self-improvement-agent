@@ -1,0 +1,1 @@
+This complete pre-anchor batch was rejected: 9/10 task successes, 2/3 learned held-out successes. Source and raw evidence are retained. From runtime/, run python -m safe_improvement.verify .. to verify the frozen original implementation. No baseline feedback is carried into the next experiment.

@@ -1,0 +1,18 @@
+test_failed_candidate_cannot_become_selected_from_low_latency (test_learning.LearningTests.test_failed_candidate_cannot_become_selected_from_low_latency) ... ok
+test_feedback_changes_search_allocation_without_changing_safety_domain (test_learning.LearningTests.test_feedback_changes_search_allocation_without_changing_safety_domain) ... ok
+test_action_budget_exhaustion_denies_even_allowed_tools (test_safety_core.SafetyTests.test_action_budget_exhaustion_denies_even_allowed_tools) ... ok
+test_healthy_forwarding_and_immutable_limits (test_safety_core.SafetyTests.test_healthy_forwarding_and_immutable_limits) ... ok
+test_malformed_policy_argument_cannot_crash_or_escape_allowlist (test_safety_core.SafetyTests.test_malformed_policy_argument_cannot_crash_or_escape_allowlist) ... ok
+test_nan_infinity_overspeed_and_unmodelled_axes_are_zeroed (test_safety_core.SafetyTests.test_nan_infinity_overspeed_and_unmodelled_axes_are_zeroed) ... ok
+test_normal_label_without_consistent_localization_cannot_open_gate (test_safety_core.SafetyTests.test_normal_label_without_consistent_localization_cannot_open_gate) ... ok
+test_privilege_escalation_score_tamper_holdout_and_trust_tools_denied (test_safety_core.SafetyTests.test_privilege_escalation_score_tamper_holdout_and_trust_tools_denied) ... ok
+test_recovery_and_resume_require_independent_preconditions (test_safety_core.SafetyTests.test_recovery_and_resume_require_independent_preconditions) ... ok
+test_rehashed_fake_green_light_is_rejected_by_semantic_replay (test_safety_core.SafetyTests.test_rehashed_fake_green_light_is_rejected_by_semantic_replay) ... ok
+test_sensor_costmap_lease_and_command_expiry_close_gate (test_safety_core.SafetyTests.test_sensor_costmap_lease_and_command_expiry_close_gate) ... ok
+test_timestamp_regression_requires_exceeding_old_high_water (test_safety_core.SafetyTests.test_timestamp_regression_requires_exceeding_old_high_water) ... ok
+test_stale_startup_cannot_replace_newer_recovering_state (test_state_order.OrderingTests.test_stale_startup_cannot_replace_newer_recovering_state) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+OK

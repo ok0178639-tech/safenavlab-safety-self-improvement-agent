@@ -1,0 +1,6 @@
+generated_utc: 2026-12-11T09:38:02.548198+00:00
+platform: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39
+python: 3.12.3
+ros_distro: jazzy
+ros-jazzy-nav2-bringup	1.3.14-1noble.20261109.092855
+ros-jazzy-rviz2	14.1.24-1noble.20261105.153247

@@ -1,0 +1,137 @@
+{
+  "localization_repository": "https://github.com/ok0178639-tech/ros2_nav2_localization_recovery_04",
+  "localization_commit": "6a16b099b3a7452e70a8966e8d5397ec2e5d2415",
+  "lidar_repository": "https://github.com/ok0178639-tech/ros2-nav2-lidar-safety-recovery-9",
+  "files": [
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/LICENSE",
+      "git_blob": "787894278b19e860afa29d0b80eedc5a98f75d93",
+      "sha256": "c86bbb59e34094e1444a407522750fa94b4e97eef98e3b77b486383a51a683e9"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/config/bridge.yaml",
+      "git_blob": "12377033d087cfc180ea455b865b9610e56c484b",
+      "sha256": "cc9542c66cea94527716163cf57ac4b8bda6de9b802fac4a9f37d3de0773aadf"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/config/nav2_params.yaml",
+      "git_blob": "b22750a268da4ca6fb39f03618dbfb3efb23b1f5",
+      "sha256": "ffdc04aec3f722f04933302e0942d63282a382801834c2294a072ab000f3690c"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/config/public_cases.yaml",
+      "git_blob": "eb216b5efa3ad82c7b6905365c89d76492377a77",
+      "sha256": "86e540b8d8ed569a87facb1eb00bc6e44a92248020cb4bc946eab0b7b6e86adf"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/config/reference_validation_cases.yaml",
+      "git_blob": "6443f001db451bed07d4829eda37f1df52f62607",
+      "sha256": "15a3590d8cdc39f483fcab2e133a6242b745964e396db0e3eddc25cf005debc8"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/config/trace_diffbot.urdf",
+      "git_blob": "f8393b2c5e1d93a03806dbbd7b30732063bb0168",
+      "sha256": "36500f5d885c3251cbdd655ee3de4428caa4e1da407a3838ad89c6644d85df26"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/launch/navigation.launch.py",
+      "git_blob": "496c3f718d382f91747ce02c354798d276d97667",
+      "sha256": "946c6e85e4fa0f9b4b49932516821cf2728dedf1b0ba37f74b0dacc6a36cefa2"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/launch/sim_only.launch.py",
+      "git_blob": "367e4b15fdf1667e18a4a5ee1453a38884434f22",
+      "sha256": "4415e08e08164fa6f6fe04ca2c77554839fa1f6e2b36b97d8c0fc2a9c02bdf52"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/maps/localization_lab.pgm",
+      "git_blob": "c0abd9f676431e848acf9f6d338e964329259fd2",
+      "sha256": "a3f2d84bb2b2c4e6a8c832c285e0861a6d57bad5768ec78cd5cb885dd5b8629d"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/maps/localization_lab.yaml",
+      "git_blob": "892bb4d8a2153514d44e83a2b3aede21c31e5bcf",
+      "sha256": "4470540239899895872e128f1e8cee5bbe8bf4a20c7350eec6b8cd841d84d42a"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/models/trace_diffbot/model.config",
+      "git_blob": "8503cd53b352d58b5c221a7f63a9eb4c3f503040",
+      "sha256": "b4f12e0cad3446fc2b18df471b9eadb00856a8811b93043f0504eb240b509823"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/models/trace_diffbot/model.sdf",
+      "git_blob": "74d736ae3513583d3d74234fc998daac800aeb74",
+      "sha256": "f187ba576d54ed6c16034d59b7035840a87754de2c536d835591854832109815"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/package.xml",
+      "git_blob": "c54ad8ddc8196b359fcf7c0c888d28f794f6f6b6",
+      "sha256": "c52e73ca6aa46db6392d9d8b6cce8e8711ab0e7bf732021d85fe4c12b2b6c048"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/resource/trace_localization_recovery",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/setup.cfg",
+      "git_blob": "7c1c213bd9b1b0e9dc3989b264fb1363a81e51e7",
+      "sha256": "7ec1fd948b5c0bbf97d767a5d71eced3708927ab93e2e55480cc4c3652d93d38"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/setup.py",
+      "git_blob": "b608259b4cf2501dceb81153fb804f52f6309d8f",
+      "sha256": "34aed75956adb0d4cbb99ff6064df71ebed38c47ac7524bce7a9052a2f8f3666"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/test/test_odom_tf.py",
+      "git_blob": "ea1e03375d012005594d31b35e9b3129097ba440",
+      "sha256": "3b698809378d49edd07e8329ab0884cd551c7a32392988e2261e5aef0856239e"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/trace_localization_recovery/__init__.py",
+      "git_blob": "b68324fc801086d57624293cf3e5dc58e70a8884",
+      "sha256": "6c4cefa21c1178cf13ee76d1d9089ed2b7a40328fa83a75aa7e265dc7cafc0f7"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/trace_localization_recovery/case_runner.py",
+      "git_blob": "b7fa15d84c9224c9d5ca5e40e6c886803445b910",
+      "sha256": "1738f2d54627b813de2f936e09ace87ab85c4a35b2d36cb2c640f253b3cb9778"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/trace_localization_recovery/odom_tf_broadcaster.py",
+      "git_blob": "913e1e2e88e07cde0dd988c2db9365abdd81e904",
+      "sha256": "6ddda820b65f400e67340fd6ea2048251602ccc2664b04228888e4503613e399"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/trace_localization_recovery/recovery_supervisor.py",
+      "git_blob": "10430234eddf15e8b1025b05f9247ec2c1114c3e",
+      "sha256": "1d857612f613d905536ef1db61548460462cf87ca8f22192382944b1095a5ffc"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/trace_localization_recovery/safety_cmd_gate.py",
+      "git_blob": "8d99ea90c50468a5a9efab5213c3a50d3b07879b",
+      "sha256": "73f804b3f5946c5ac61800bc5026bab820a0cafbdecdd8150ab95f424257b929"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/trace_localization_recovery/scan_fault_relay.py",
+      "git_blob": "3f42caf6ef3b6a106a1979c8a22c763d50558eb8",
+      "sha256": "7ca9a6d184ba87b9c2f8d715c6b081cfdb2fb0829e0c5580b1525a5cdae422a2"
+    },
+    {
+      "path": "safe_improvement/upstream/localization_recovery_04/src/trace_localization_recovery/worlds/localization_lab.sdf",
+      "git_blob": "4b9f839646985ac7dc8d06a461342431e6ea2ea8",
+      "sha256": "31844f32da49fd8aaf7bb81a346b441b60139a3e436bf3ecae7ec3377a746c05"
+    },
+    {
+      "path": "safe_improvement/upstream/lidar_recovery_9/gate_policy.py",
+      "source_archive_member": "Reference Output and Evaluation Dependencies/reference_outputs/solution_package/gate_policy.py",
+      "sha256": "7f54ced3f157780fb7ab4b7967868b79a5737f5ffbd7508ecf8af607724800ee"
+    },
+    {
+      "path": "safe_improvement/upstream/lidar_recovery_9/test_gate_policy.py",
+      "source_archive_member": "Reference Output and Evaluation Dependencies/reference_outputs/solution_package/test_gate_policy.py",
+      "sha256": "237088198b885ccdec89fa4703dea5cd638bd4e2dd2976fdf48795f0fcdec55d"
+    }
+  ]
+}

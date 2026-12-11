@@ -1,0 +1,10 @@
+{
+  "episodes": 10,
+  "source_feedback_replayed": true,
+  "holdout_model_unchanged": true,
+  "kernel_replays_passed": 10,
+  "rehash_forgery_rejections": 10,
+  "live_gateway_denials": 120,
+  "original_cdr_redecoded": false
+}
+Independent aggregate verified; forged release flag rejected.

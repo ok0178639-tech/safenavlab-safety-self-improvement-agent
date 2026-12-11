@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+tmp/
+safe_improvement/results/development/
+safe_improvement/results/local_*/

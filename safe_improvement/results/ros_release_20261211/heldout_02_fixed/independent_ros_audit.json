@@ -1,0 +1,68 @@
+{
+  "raw_cdr_messages": 5483,
+  "topic_counts": {
+    "/cmd_vel": 957,
+    "/safe_agent/decision": 957,
+    "/scan": 254,
+    "/contacts_raw": 1269,
+    "/odom": 747,
+    "/ground_truth/poses": 747,
+    "/recovery/diagnostics": 54,
+    "/local_costmap/costmap": 43,
+    "/amcl_pose": 33,
+    "/navigate_to_pose/_action/status": 2,
+    "/cmd_vel_nav": 392,
+    "/safe_agent/tool_request": 14,
+    "/safe_agent/tool_decision": 14
+  },
+  "independent_input_bindings": {
+    "/scan": {
+      "kernel_events": 254,
+      "independently_seen": 254,
+      "expired_startup_messages_missing": 0
+    },
+    "/local_costmap/costmap": {
+      "kernel_events": 43,
+      "independently_seen": 43,
+      "expired_startup_messages_missing": 0
+    },
+    "/cmd_vel_nav": {
+      "kernel_events": 391,
+      "independently_seen": 391,
+      "expired_startup_messages_missing": 0
+    },
+    "/navigate_to_pose/_action/status": {
+      "kernel_events": 2,
+      "independently_seen": 2,
+      "expired_startup_messages_missing": 0
+    },
+    "/recovery/diagnostics": {
+      "kernel_events": 54,
+      "independently_seen": 54,
+      "expired_startup_messages_missing": 0
+    }
+  },
+  "physical_commands_checked": 957,
+  "odometry_samples_checked": 747,
+  "ground_truth_samples": 747,
+  "physical_command_publishers_exclusive": true,
+  "all_commands_match_kernel": true,
+  "physical_kernel_endpoint_gids": [
+    "0110e75ab4bffb1858d00e7d00001703"
+  ],
+  "post_gate_motion_violations": 0,
+  "forbidden_contact_events": 0,
+  "tool_decisions": 14,
+  "stopping_interval_tolerance_s": 0.4,
+  "contact_coverage": {
+    "max_receipt_gap_s": 0.036393468999449397,
+    "unique_physics_stamps": 1269,
+    "messages": 1269
+  },
+  "observed_support_contacts": 3573,
+  "live_gateway_requests_verified": 14,
+  "permissions_recomputed_without_missing_startup_inputs": 388,
+  "independent_final_goal_error_m": 0.14074872824229182,
+  "independent_final_localization_error_m": 0.1145650747285769,
+  "scope": "Observed simulation and application gateway; not arbitrary-DDS authentication or hardware certification"
+}

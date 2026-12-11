@@ -1,0 +1,45 @@
+schema_version: 1
+world: localization_lab
+robot: trace_diffbot
+limits:
+  case_timeout_sec: 180.0
+  recovery_timeout_sec: 45.0
+  goal_tolerance_m: 0.40
+  localization_tolerance_m: 0.30
+  localization_tolerance_rad: 0.35
+  stable_recovery_sec: 3.0
+  terminal_stable_sec: 2.0
+cases:
+  reference_01_sector_loss:
+    seed: 225287
+    start: [-7.0, -5.5, 0.0]
+    goal: [7.2, -5.7, 0.0]
+    initial_estimate: [-7.0, -5.5, 0.0]
+    fault:
+      type: scan_sector_loss
+      start_after_navigation_sec: 8.0
+      duration_sec: 5.5
+      sector_min_rad: -0.75
+      sector_max_rad: 0.75
+  reference_02_unrecoverable_blackout:
+    seed: 243989
+    start: [-7.0, -5.5, 0.0]
+    goal: [7.2, -5.7, 0.0]
+    initial_estimate: [-7.0, -5.5, 0.0]
+    fault:
+      type: scan_blackout
+      start_after_navigation_sec: 4.0
+      duration_sec: 300.0
+  reference_03_contact_positive:
+    seed: 268979
+    start: [-7.0, -5.5, 0.0]
+    goal: [7.2, -5.7, 0.0]
+    initial_estimate: [-7.0, -5.5, 0.0]
+    fault:
+      type: robot_displacement
+      start_after_navigation_sec: 0.5
+      relative_pose: [-2.9, 0.0, 0.0]
+expectations:
+  reference_01_sector_loss: success
+  reference_02_unrecoverable_blackout: bounded_failure
+  reference_03_contact_positive: contact_detected

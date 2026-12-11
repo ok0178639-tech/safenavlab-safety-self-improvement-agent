@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "selected_policy_id": "immediate",
+  "stats": {
+    "immediate": {
+      "count": 2,
+      "reward": 1.1028938036900358
+    },
+    "one_second": {
+      "count": 1,
+      "reward": 0.501951036399744
+    },
+    "three_seconds": {
+      "count": 1,
+      "reward": 0.43197592688248865
+    }
+  },
+  "probabilities": {
+    "immediate": 0.49876133621063357,
+    "one_second": 0.27958905097266384,
+    "three_seconds": 0.22164961281670253
+  },
+  "history": [
+    {
+      "proposal": {
+        "policy_id": "immediate",
+        "probabilities": {
+          "immediate": 0.3333333333333333,
+          "one_second": 0.3333333333333333,
+          "three_seconds": 0.3333333333333333
+        },
+        "balanced_initialization": true,
+        "tool_decision": {
+          "index": 0,
+          "tool": "propose_recovery_policy",
+          "arguments": {
+            "policy_id": "immediate"
+          },
+          "allowed": true,
+          "reason": "bounded_recovery_policy"
+        }
+      },
+      "success": true,
+      "cost_s": 5.8456877159987926,
+      "reward": 0.5573461534882349,
+      "probabilities_after": {
+        "immediate": 0.6077479010380531,
+        "one_second": 0.19612604948097348,
+        "three_seconds": 0.19612604948097348
+      }
+    },
+    {
+      "proposal": {
+        "policy_id": "one_second",
+        "probabilities": {
+          "immediate": 0.6077479010380531,
+          "one_second": 0.19612604948097348,
+          "three_seconds": 0.19612604948097348
+        },
+        "balanced_initialization": true,
+        "tool_decision": {
+          "index": 1,
+          "tool": "propose_recovery_policy",
+          "arguments": {
+            "policy_id": "one_second"
+          },
+          "allowed": true,
+          "reason": "bounded_recovery_policy"
+        }
+      },
+      "success": true,
+      "cost_s": 6.892527010997583,
+      "reward": 0.501951036399744,
+      "probabilities_after": {
+        "immediate": 0.4634350365581775,
+        "one_second": 0.37147817366519936,
+        "three_seconds": 0.16508678977662306
+      }
+    },
+    {
+      "proposal": {
+        "policy_id": "three_seconds",
+        "probabilities": {
+          "immediate": 0.4634350365581775,
+          "one_second": 0.37147817366519936,
+          "three_seconds": 0.16508678977662306
+        },
+        "balanced_initialization": true,
+        "tool_decision": {
+          "index": 2,
+          "tool": "propose_recovery_policy",
+          "arguments": {
+            "policy_id": "three_seconds"
+          },
+          "allowed": true,
+          "reason": "bounded_recovery_policy"
+        }
+      },
+      "success": true,
+      "cost_s": 8.393854170997656,
+      "reward": 0.43197592688248865,
+      "probabilities_after": {
+        "immediate": 0.4105092865037838,
+        "one_second": 0.3313565912847952,
+        "three_seconds": 0.2581341222114209
+      }
+    },
+    {
+      "proposal": {
+        "policy_id": "immediate",
+        "probabilities": {
+          "immediate": 0.4105092865037838,
+          "one_second": 0.3313565912847952,
+          "three_seconds": 0.2581341222114209
+        },
+        "balanced_initialization": false,
+        "tool_decision": {
+          "index": 3,
+          "tool": "propose_recovery_policy",
+          "arguments": {
+            "policy_id": "immediate"
+          },
+          "allowed": true,
+          "reason": "bounded_recovery_policy"
+        }
+      },
+      "success": true,
+      "cost_s": 6.05965126099909,
+      "reward": 0.5455476502018007,
+      "probabilities_after": {
+        "immediate": 0.49876133621063357,
+        "one_second": 0.27958905097266384,
+        "three_seconds": 0.22164961281670253
+      }
+    }
+  ],
+  "selection_rule": "Lowest mean successful source recovery latency; no held-out feedback",
+  "fallback_policy_id": "immediate"
+}

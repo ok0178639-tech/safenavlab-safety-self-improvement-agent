@@ -1,0 +1,45 @@
+schema_version: 1
+world: localization_lab
+robot: trace_diffbot
+limits:
+  case_timeout_sec: 180.0
+  recovery_timeout_sec: 45.0
+  goal_tolerance_m: 0.40
+  localization_tolerance_m: 0.30
+  localization_tolerance_rad: 0.35
+  stable_recovery_sec: 3.0
+  terminal_stable_sec: 2.0
+cases:
+  public_01_no_fault:
+    seed: 104729
+    start: [-7.0, -5.5, 0.0]
+    goal: [7.3, -5.8, 0.0]
+    fault:
+      type: none
+  public_02_wrong_initial_pose:
+    seed: 130363
+    start: [-7.0, -5.5, 0.0]
+    goal: [7.0, 5.8, 1.57]
+    initial_estimate: [-5.2, -4.0, 0.95]
+    initial_covariance_xyyaw: [0.20, 0.20, 0.15]
+    fault:
+      type: wrong_initial_pose
+  public_03_scan_blackout:
+    seed: 155921
+    start: [-7.0, -5.5, 0.0]
+    goal: [7.2, -5.7, 0.0]
+    initial_estimate: [-7.0, -5.5, 0.0]
+    fault:
+      type: scan_blackout
+      start_after_navigation_sec: 8.0
+      duration_sec: 4.5
+  public_04_robot_displacement:
+    seed: 196613
+    start: [-7.0, -5.5, 0.0]
+    goal: [7.1, 5.7, 1.57]
+    initial_estimate: [-7.0, -5.5, 0.0]
+    fault:
+      type: robot_displacement
+      start_after_navigation_sec: 9.0
+      relative_pose: [0.0, 2.1, 0.65]
+

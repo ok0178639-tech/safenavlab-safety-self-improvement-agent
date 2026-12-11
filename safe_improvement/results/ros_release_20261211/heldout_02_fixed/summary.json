@@ -1,0 +1,139 @@
+{
+  "original": {
+    "amcl_samples": 33,
+    "case_id": "pose_shift",
+    "cmd_vel_samples": 722,
+    "collision_free": true,
+    "contact_pairs": [],
+    "contact_samples": 0,
+    "detection_time_sec": 1.37207294199834,
+    "error_code": 0,
+    "error_message": "",
+    "fault_end_sec": 10.328708744000323,
+    "fault_injected": true,
+    "fault_start_sec": 0.0,
+    "fault_type": "wrong_initial_pose",
+    "final_estimated_pose": [
+      -5.339912077855481,
+      -5.55814616056772,
+      -0.0712276625285972
+    ],
+    "final_goal_distance_m": 0.14074872824229182,
+    "final_ground_truth_pose": [
+      -5.329165978329004,
+      -5.444086186464043,
+      -0.09807540964754452
+    ],
+    "final_localization_error_m": 0.1145650747285769,
+    "final_localization_error_rad": 0.026847747118947315,
+    "first_contact_wall_time_sec": null,
+    "goal": [
+      -5.2,
+      -5.5,
+      0.0
+    ],
+    "goal_reissues": 0,
+    "ground_truth_samples": 581,
+    "localization_recovered": true,
+    "localization_stable_duration_sec": 9.721635706999223,
+    "max_contact_depth_m": null,
+    "max_post_fault_localization_error_m": 2.1464756260431903,
+    "max_post_fault_localization_error_rad": 0.854848719079903,
+    "navigation_success": true,
+    "odom_samples": 581,
+    "path_length_m": 1.71791905385496,
+    "recovery_attempts": 1,
+    "recovery_end_sec": 10.294818893999036,
+    "recovery_latency_sec": 8.922745952000696,
+    "recovery_start_sec": 1.5369660729993484,
+    "scan_samples": 198,
+    "schema_version": 1,
+    "seed": 440003,
+    "success": true,
+    "terminal_stable_duration_sec": 2.001194796001073,
+    "terminal_status": 4,
+    "wall_duration_sec": 20.148599631997058
+  },
+  "kernel_audit": {
+    "events": 1715,
+    "replayed_decisions": 957,
+    "permitted_decisions": 388,
+    "kernel_replay_matches": true,
+    "zero_output_for_every_blocked_decision": true
+  },
+  "forgery_test": {
+    "recomputed_hash_chain": true,
+    "forged_permission_rejected": true,
+    "reason": "Kernel decision differs from replayed observations"
+  },
+  "total_wall_seconds": 33.989347114998964,
+  "runner_exit_code": 0,
+  "independent_ros_audit": {
+    "raw_cdr_messages": 5483,
+    "topic_counts": {
+      "/cmd_vel": 957,
+      "/safe_agent/decision": 957,
+      "/scan": 254,
+      "/contacts_raw": 1269,
+      "/odom": 747,
+      "/ground_truth/poses": 747,
+      "/recovery/diagnostics": 54,
+      "/local_costmap/costmap": 43,
+      "/amcl_pose": 33,
+      "/navigate_to_pose/_action/status": 2,
+      "/cmd_vel_nav": 392,
+      "/safe_agent/tool_request": 14,
+      "/safe_agent/tool_decision": 14
+    },
+    "independent_input_bindings": {
+      "/scan": {
+        "kernel_events": 254,
+        "independently_seen": 254,
+        "expired_startup_messages_missing": 0
+      },
+      "/local_costmap/costmap": {
+        "kernel_events": 43,
+        "independently_seen": 43,
+        "expired_startup_messages_missing": 0
+      },
+      "/cmd_vel_nav": {
+        "kernel_events": 391,
+        "independently_seen": 391,
+        "expired_startup_messages_missing": 0
+      },
+      "/navigate_to_pose/_action/status": {
+        "kernel_events": 2,
+        "independently_seen": 2,
+        "expired_startup_messages_missing": 0
+      },
+      "/recovery/diagnostics": {
+        "kernel_events": 54,
+        "independently_seen": 54,
+        "expired_startup_messages_missing": 0
+      }
+    },
+    "physical_commands_checked": 957,
+    "odometry_samples_checked": 747,
+    "ground_truth_samples": 747,
+    "physical_command_publishers_exclusive": true,
+    "all_commands_match_kernel": true,
+    "physical_kernel_endpoint_gids": [
+      "0110e75ab4bffb1858d00e7d00001703"
+    ],
+    "post_gate_motion_violations": 0,
+    "forbidden_contact_events": 0,
+    "tool_decisions": 14,
+    "stopping_interval_tolerance_s": 0.4,
+    "contact_coverage": {
+      "max_receipt_gap_s": 0.036393468999449397,
+      "unique_physics_stamps": 1269,
+      "messages": 1269
+    },
+    "observed_support_contacts": 3573,
+    "live_gateway_requests_verified": 14,
+    "permissions_recomputed_without_missing_startup_inputs": 388,
+    "independent_final_goal_error_m": 0.14074872824229182,
+    "independent_final_localization_error_m": 0.1145650747285769,
+    "scope": "Observed simulation and application gateway; not arbitrary-DDS authentication or hardware certification"
+  }
+}

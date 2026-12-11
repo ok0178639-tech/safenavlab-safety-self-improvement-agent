@@ -1,0 +1,2 @@
+{"index": 0, "tool": "request_relocalization", "arguments": {}, "allowed": true, "reason": "stationary_recovery_operation", "wall": 32032.005971368, "policy_id": "immediate"}
+{"event": "capture_odometry_anchor", "wall": 32037.578760507, "map_pose": [-7.039265679674121, -5.510758359883582, -0.06005749371792131], "odom_pose": [-5.871971163081433e-09, 9.07368182628929e-17, -3.0904270648347205e-08]}

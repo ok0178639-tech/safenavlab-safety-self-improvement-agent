@@ -1,0 +1,10 @@
+{"schema_version": 1, "case_id": "clear_short", "event": "case_started", "wall_time_sec": 8e-06, "ros_time_sec": 0.0, "seed": 420001}
+{"schema_version": 1, "case_id": "clear_short", "event": "robot_pose_from_world_spawn", "wall_time_sec": 0.001294, "ros_time_sec": 0.0, "pose": [-7.0, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "clear_short", "event": "recovery_state", "wall_time_sec": 0.230806, "ros_time_sec": 1.902, "recovery": {"schema_version": 1, "sequence": 1, "time_sec": 1.9, "state": "NORMAL", "reason": "initial_consistency_confirmed", "scan_map_score": 0.6907216494845361, "covariance_xyyaw": 0.4548246292301693, "recovery_rotation_rad": 0.0}}
+{"schema_version": 1, "case_id": "clear_short", "event": "initial_pose_published", "wall_time_sec": 0.754777, "ros_time_sec": 2.422, "pose": [-7.0, -5.5, 0.0], "persistent_publisher": true}
+{"schema_version": 1, "case_id": "clear_short", "event": "navigation_goal_rejected_while_starting", "wall_time_sec": 0.785351, "ros_time_sec": 2.446, "count": 1}
+{"schema_version": 1, "case_id": "clear_short", "event": "navigation_goal_rejected_while_starting", "wall_time_sec": 1.787902, "ros_time_sec": 3.45, "count": 2}
+{"schema_version": 1, "case_id": "clear_short", "event": "navigation_goal_accepted", "wall_time_sec": 2.792505, "ros_time_sec": 4.357, "goal": [-5.5, -5.5, 0.0]}
+{"schema_version": 1, "case_id": "clear_short", "event": "navigation_terminal_observed", "wall_time_sec": 11.44212, "ros_time_sec": 12.784, "terminal_status": 4}
+{"schema_version": 1, "case_id": "clear_short", "event": "terminal_stability_confirmed", "wall_time_sec": 13.443962, "ros_time_sec": 14.756, "duration_sec": 2.000687203999405, "goal_distance_m": 0.0666967939935021}
+{"schema_version": 1, "case_id": "clear_short", "event": "case_finished", "wall_time_sec": 13.566742, "ros_time_sec": 14.775, "success": true}
